@@ -1,0 +1,11 @@
+{
+  "name": "mtls-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local login flow test app with optional HTTPS for TLS experiments.",
+  "scripts": {
+    "start": "node server.js",
+    "start:certs": "REQUEST_CLIENT_CERT=true node server.js",
+    "certs": "bash scripts/generate-localhost-cert.sh"
+  }
+}
